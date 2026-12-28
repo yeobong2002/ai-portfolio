@@ -16,7 +16,7 @@ Windows에서는 WSL(Ubuntu)을 쓰는 것이 가장 간단합니다.
 sudo apt install gfortran
 gfortran -std=legacy -O2 -w -o tesim temain_mod.f teprob.f
 python gen.py          # ../data/tep_sim_normal.npz 생성 (정상 run 33개, 약 15초)
-                       # 마지막 비교 출력은 ../data/tep/d00.dat 가 있어야 함 (노트북을 한 번 실행하면 자동으로 받아짐)
+                       # 마지막 비교 출력은 ../data/tep/d00.dat 가 있어야 함 (저장소에 포함)
 ```
 
 - `gen.py`의 `run(seed, n, fault)`로 다른 시드, 다른 길이, 결함 run도 만들 수 있습니다.

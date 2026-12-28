@@ -1,15 +1,15 @@
 # 4주차: 지도학습 (Supervised Learning)
 
-> 충북대학교 산업인공지능연구센터 | 강사: 김영진 (you359@cbnu.ac.kr)
+제조AI실제 4주차 강의 정리입니다.
 
 ---
 
 ## 목차
 
-1. Introduction to Supervised Learning
-2. Losses and Logits for Supervised Learning
-3. Challenging Problems
-4. Techniques
+1. [Introduction to Supervised Learning](#1-introduction-to-supervised-learning)
+2. [Losses and Logits for Supervised Learning](#2-losses-and-logits-for-supervised-learning)
+3. [Challenging Problems](#3-challenging-problems)
+4. [Techniques](#4-techniques-문제별-해결-기법)
 
 ---
 
@@ -38,7 +38,7 @@ Labeled Data(입력 + 정답 레이블)를 이용해 모델을 학습시키고, 
 ## 2. Losses and Logits for Supervised Learning
 
 ### Loss란?
-- 인공 신경망의 **예측 값(ŷ)**과 **실제 값(y)** 간의 차이(오류)
+- 인공 신경망의 **예측 값**(ŷ)과 **실제 값**(y) 간의 차이(오류)
 - **손실 함수(Cost/Loss Function)**: 이 차이(오류)를 정의하는 함수
 
 ### Logits란?
@@ -82,7 +82,7 @@ $$
 - 계산 비용이 다소 높음
 - 하이퍼파라미터 δ 설정 필요
 
-> 실습: `1.nn_regression_loss_comparison.ipynb`
+> 실습: [`lab4_1_regression_activation_and_loss.ipynb`](./lab4_1_regression_activation_and_loss.ipynb)
 
 ---
 
@@ -93,14 +93,14 @@ $$
 - 출력 활성화 함수: 일반적으로 **sigmoid**
 - 손실 함수: **Binary Cross-Entropy (BCE)**, Log loss라고도 함
 
-$$L_{BCE} = y\log\hat{y} + (1-y)\log(1-\hat{y})$$
+$$L_{BCE} = -\left(y\log\hat{y} + (1-y)\log(1-\hat{y})\right)$$
 
 #### 다중 클래스 분류 (Multi-Class Classification)
 - 출력 차원: K개 class
 - 출력 활성화 함수: 일반적으로 **softmax**
 - 손실 함수: **Categorical Cross-Entropy (CE)**
 
-$$softmax(y_i) = \frac{e^{y_i}}{\sum_{i=0}^{n}e^{y_i}} \qquad L_{CE} = -\sum_{k=1}^{K}y_k\log(\hat{y}_k)$$
+$$\mathrm{softmax}(z_i) = \frac{e^{z_i}}{\sum_{j=1}^{K}e^{z_j}} \qquad L_{CE} = -\sum_{k=1}^{K}y_k\log(\hat{y}_k)$$
 
 - CE는 BCE의 일반화된 버전 (K=2 → K>2)
 
@@ -111,7 +111,7 @@ $$softmax(y_i) = \frac{e^{y_i}}{\sum_{i=0}^{n}e^{y_i}} \qquad L_{CE} = -\sum_{k=
 
 $$L_{BCE} = -\frac{1}{K}\sum_{k=1}^{K}\left(y_k\log\hat{y}_k + (1-y_k)\log(1-\hat{y}_k)\right)$$
 
-> 실습: `2.nn_classification_examples.ipynb`, `2-1.nn_multiclass_classification.ipynb`
+> 실습: [`lab4_2_classification_activation_and_loss.ipynb`](./lab4_2_classification_activation_and_loss.ipynb)
 
 ---
 
@@ -138,7 +138,7 @@ $$\frac{\partial C_0}{\partial w^{(L-1)}} = \frac{\partial z^{(L-1)}}{\partial w
 - 데이터가 매우 적거나(1~10개 샘플) 아예 존재하지 않는 경우
 - 또는 정상 데이터만 존재하는 경우 (normal: n, abnormal: 0)
 
-> 실습: `3.vanishing_gradient_demo.ipynb`, `4-1.overfitting_dataset_size_demo.ipynb`, `4-2.overfitting_demo.ipynb`, `5.class_imbalanced_demo.ipynb`
+> 실습: [`lab4_3_challenging_problems.ipynb`](./lab4_3_challenging_problems.ipynb)
 
 ---
 
@@ -175,9 +175,4 @@ $$L = \frac{1}{N}\sum_{i=1}^{N}w_{y_i}\cdot\ell(\hat{y}_i, y_i)$$
 | Weakly Supervision | Semi-supervised, Self-supervised, Unsupervised Learning |
 | Meta Learning | Few-Shot/One-Shot Learning, Meta Learning, Metric Learning |
 
-> 실습: `6.residual_vs_plain_demo.ipynb`, `7.l1_l2_regularization_demo.ipynb`, `8.dropout_demo.ipynb`, `9.data_aug_class_weight_demo.ipynb`
-
----
-
-## 다음 주 예고 (5주차)
-**Learning Strategies: Unsupervised Learning** — 비지도학습의 동작 방식과 학습 방법, 응용 방안 등
+> 실습: [`lab4_4_techniques_for_challenging_problems.ipynb`](./lab4_4_techniques_for_challenging_problems.ipynb)
