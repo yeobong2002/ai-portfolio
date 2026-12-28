@@ -1,0 +1,11 @@
+{
+  "Q1": {
+    "wins_all": 27,
+    "wins_without_post_fault": 27
+  },
+  "Q2_improved_files": {
+    "GMM 성분 3": 20,
+    "GMM 성분 5": 24,
+    "LSTM-AE": 13
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "GMM": {
+    "sensors": "-P-V-C",
+    "gmm_k": 5,
+    "gmm_cov": "full",
+    "L": 60,
+    "latent": 32,
+    "thr": "p99.5",
+    "k": 5
+  },
+  "LSTM-AE": {
+    "sensors": "-P-V",
+    "gmm_k": 3,
+    "gmm_cov": "full",
+    "L": 60,
+    "latent": 32,
+    "thr": "p95",
+    "k": 1
+  }
+}

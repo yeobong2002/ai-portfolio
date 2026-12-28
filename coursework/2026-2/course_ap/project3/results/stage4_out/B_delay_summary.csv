@@ -1,0 +1,3 @@
+﻿model,cases,median_delay_s,mean_delay_s,max_delay_s,missed
+GMM,23,9.0,22.52173913043478,65.0,0
+LSTM-AE,84,3.0,6.809523809523809,35.0,0

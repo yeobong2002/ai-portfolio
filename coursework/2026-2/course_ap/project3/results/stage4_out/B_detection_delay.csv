@@ -1,0 +1,137 @@
+﻿model,seed_run,file,type,delay_s,already_on
+GMM,0,valve1/0.csv,입구 밸브 폐쇄,0.0,True
+GMM,0,valve1/1.csv,입구 밸브 폐쇄,4.0,False
+GMM,0,valve1/2.csv,입구 밸브 폐쇄,0.0,True
+GMM,0,valve1/3.csv,입구 밸브 폐쇄,65.0,False
+GMM,0,valve1/4.csv,입구 밸브 폐쇄,12.0,False
+GMM,0,valve1/5.csv,입구 밸브 폐쇄,29.0,False
+GMM,0,valve1/6.csv,입구 밸브 폐쇄,9.0,False
+GMM,0,valve1/7.csv,입구 밸브 폐쇄,39.0,False
+GMM,0,valve1/8.csv,입구 밸브 폐쇄,6.0,False
+GMM,0,valve1/9.csv,입구 밸브 폐쇄,0.0,True
+GMM,0,valve1/10.csv,입구 밸브 폐쇄,7.0,False
+GMM,0,valve1/11.csv,입구 밸브 폐쇄,58.0,False
+GMM,0,valve1/12.csv,입구 밸브 폐쇄,0.0,True
+GMM,0,valve1/13.csv,입구 밸브 폐쇄,34.0,False
+GMM,0,valve1/14.csv,입구 밸브 폐쇄,44.0,False
+GMM,0,valve1/15.csv,입구 밸브 폐쇄,0.0,True
+GMM,0,valve2/0.csv,출구 밸브 폐쇄,5.0,False
+GMM,0,valve2/1.csv,출구 밸브 폐쇄,53.0,False
+GMM,0,valve2/2.csv,출구 밸브 폐쇄,0.0,True
+GMM,0,valve2/3.csv,출구 밸브 폐쇄,53.0,False
+GMM,0,other/1.csv,누수·물 추가,0.0,True
+GMM,0,other/2.csv,누수·물 추가,4.0,False
+GMM,0,other/3.csv,누수·물 추가,13.0,False
+GMM,0,other/4.csv,누수·물 추가,0.0,True
+GMM,0,other/5.csv,회전축 불균형,4.0,False
+GMM,0,other/6.csv,회전축 불균형,4.0,False
+GMM,0,other/7.csv,회전축 불균형,5.0,False
+GMM,0,other/8.csv,회전축 불균형,48.0,False
+GMM,0,other/9.csv,회전축 불균형,0.0,True
+GMM,0,other/10.csv,순환 수량 증가,0.0,True
+GMM,0,other/11.csv,순환 수량 증가,5.0,False
+GMM,0,other/12.csv,캐비테이션,0.0,True
+GMM,0,other/13.csv,캐비테이션,9.0,False
+GMM,0,other/14.csv,고온수 공급,8.0,False
+LSTM-AE,0,valve1/0.csv,입구 밸브 폐쇄,1.0,False
+LSTM-AE,0,valve1/1.csv,입구 밸브 폐쇄,1.0,False
+LSTM-AE,0,valve1/2.csv,입구 밸브 폐쇄,0.0,True
+LSTM-AE,0,valve1/3.csv,입구 밸브 폐쇄,9.0,False
+LSTM-AE,0,valve1/4.csv,입구 밸브 폐쇄,0.0,False
+LSTM-AE,0,valve1/5.csv,입구 밸브 폐쇄,0.0,False
+LSTM-AE,0,valve1/6.csv,입구 밸브 폐쇄,5.0,False
+LSTM-AE,0,valve1/7.csv,입구 밸브 폐쇄,2.0,False
+LSTM-AE,0,valve1/8.csv,입구 밸브 폐쇄,3.0,False
+LSTM-AE,0,valve1/9.csv,입구 밸브 폐쇄,0.0,False
+LSTM-AE,0,valve1/10.csv,입구 밸브 폐쇄,2.0,True
+LSTM-AE,0,valve1/11.csv,입구 밸브 폐쇄,28.0,False
+LSTM-AE,0,valve1/12.csv,입구 밸브 폐쇄,0.0,True
+LSTM-AE,0,valve1/13.csv,입구 밸브 폐쇄,9.0,False
+LSTM-AE,0,valve1/14.csv,입구 밸브 폐쇄,15.0,False
+LSTM-AE,0,valve1/15.csv,입구 밸브 폐쇄,0.0,True
+LSTM-AE,0,valve2/0.csv,출구 밸브 폐쇄,0.0,False
+LSTM-AE,0,valve2/1.csv,출구 밸브 폐쇄,11.0,False
+LSTM-AE,0,valve2/2.csv,출구 밸브 폐쇄,0.0,True
+LSTM-AE,0,valve2/3.csv,출구 밸브 폐쇄,13.0,False
+LSTM-AE,0,other/1.csv,누수·물 추가,0.0,True
+LSTM-AE,0,other/2.csv,누수·물 추가,0.0,False
+LSTM-AE,0,other/3.csv,누수·물 추가,8.0,False
+LSTM-AE,0,other/4.csv,누수·물 추가,1.0,True
+LSTM-AE,0,other/5.csv,회전축 불균형,0.0,False
+LSTM-AE,0,other/6.csv,회전축 불균형,0.0,False
+LSTM-AE,0,other/7.csv,회전축 불균형,1.0,False
+LSTM-AE,0,other/8.csv,회전축 불균형,1.0,False
+LSTM-AE,0,other/9.csv,회전축 불균형,2.0,False
+LSTM-AE,0,other/10.csv,순환 수량 증가,2.0,False
+LSTM-AE,0,other/11.csv,순환 수량 증가,3.0,False
+LSTM-AE,0,other/12.csv,캐비테이션,0.0,False
+LSTM-AE,0,other/13.csv,캐비테이션,3.0,False
+LSTM-AE,0,other/14.csv,고온수 공급,4.0,False
+LSTM-AE,1,valve1/0.csv,입구 밸브 폐쇄,9.0,False
+LSTM-AE,1,valve1/1.csv,입구 밸브 폐쇄,0.0,True
+LSTM-AE,1,valve1/2.csv,입구 밸브 폐쇄,0.0,False
+LSTM-AE,1,valve1/3.csv,입구 밸브 폐쇄,24.0,False
+LSTM-AE,1,valve1/4.csv,입구 밸브 폐쇄,2.0,False
+LSTM-AE,1,valve1/5.csv,입구 밸브 폐쇄,11.0,False
+LSTM-AE,1,valve1/6.csv,입구 밸브 폐쇄,8.0,False
+LSTM-AE,1,valve1/7.csv,입구 밸브 폐쇄,8.0,False
+LSTM-AE,1,valve1/8.csv,입구 밸브 폐쇄,3.0,False
+LSTM-AE,1,valve1/9.csv,입구 밸브 폐쇄,1.0,True
+LSTM-AE,1,valve1/10.csv,입구 밸브 폐쇄,3.0,True
+LSTM-AE,1,valve1/11.csv,입구 밸브 폐쇄,31.0,False
+LSTM-AE,1,valve1/12.csv,입구 밸브 폐쇄,0.0,True
+LSTM-AE,1,valve1/13.csv,입구 밸브 폐쇄,22.0,False
+LSTM-AE,1,valve1/14.csv,입구 밸브 폐쇄,26.0,False
+LSTM-AE,1,valve1/15.csv,입구 밸브 폐쇄,0.0,True
+LSTM-AE,1,valve2/0.csv,출구 밸브 폐쇄,0.0,False
+LSTM-AE,1,valve2/1.csv,출구 밸브 폐쇄,11.0,False
+LSTM-AE,1,valve2/2.csv,출구 밸브 폐쇄,9.0,False
+LSTM-AE,1,valve2/3.csv,출구 밸브 폐쇄,13.0,False
+LSTM-AE,1,other/1.csv,누수·물 추가,6.0,True
+LSTM-AE,1,other/2.csv,누수·물 추가,0.0,False
+LSTM-AE,1,other/3.csv,누수·물 추가,4.0,False
+LSTM-AE,1,other/4.csv,누수·물 추가,20.0,False
+LSTM-AE,1,other/5.csv,회전축 불균형,0.0,False
+LSTM-AE,1,other/6.csv,회전축 불균형,0.0,False
+LSTM-AE,1,other/7.csv,회전축 불균형,1.0,False
+LSTM-AE,1,other/8.csv,회전축 불균형,0.0,False
+LSTM-AE,1,other/9.csv,회전축 불균형,2.0,False
+LSTM-AE,1,other/10.csv,순환 수량 증가,9.0,False
+LSTM-AE,1,other/11.csv,순환 수량 증가,2.0,False
+LSTM-AE,1,other/12.csv,캐비테이션,15.0,False
+LSTM-AE,1,other/13.csv,캐비테이션,10.0,False
+LSTM-AE,1,other/14.csv,고온수 공급,4.0,False
+LSTM-AE,2,valve1/0.csv,입구 밸브 폐쇄,35.0,False
+LSTM-AE,2,valve1/1.csv,입구 밸브 폐쇄,1.0,False
+LSTM-AE,2,valve1/2.csv,입구 밸브 폐쇄,0.0,True
+LSTM-AE,2,valve1/3.csv,입구 밸브 폐쇄,26.0,False
+LSTM-AE,2,valve1/4.csv,입구 밸브 폐쇄,2.0,False
+LSTM-AE,2,valve1/5.csv,입구 밸브 폐쇄,4.0,False
+LSTM-AE,2,valve1/6.csv,입구 밸브 폐쇄,5.0,False
+LSTM-AE,2,valve1/7.csv,입구 밸브 폐쇄,2.0,False
+LSTM-AE,2,valve1/8.csv,입구 밸브 폐쇄,3.0,False
+LSTM-AE,2,valve1/9.csv,입구 밸브 폐쇄,1.0,True
+LSTM-AE,2,valve1/10.csv,입구 밸브 폐쇄,2.0,False
+LSTM-AE,2,valve1/11.csv,입구 밸브 폐쇄,14.0,False
+LSTM-AE,2,valve1/12.csv,입구 밸브 폐쇄,0.0,True
+LSTM-AE,2,valve1/13.csv,입구 밸브 폐쇄,22.0,False
+LSTM-AE,2,valve1/14.csv,입구 밸브 폐쇄,15.0,False
+LSTM-AE,2,valve1/15.csv,입구 밸브 폐쇄,0.0,True
+LSTM-AE,2,valve2/0.csv,출구 밸브 폐쇄,0.0,False
+LSTM-AE,2,valve2/1.csv,출구 밸브 폐쇄,11.0,False
+LSTM-AE,2,valve2/2.csv,출구 밸브 폐쇄,0.0,False
+LSTM-AE,2,valve2/3.csv,출구 밸브 폐쇄,3.0,False
+LSTM-AE,2,other/1.csv,누수·물 추가,12.0,False
+LSTM-AE,2,other/2.csv,누수·물 추가,0.0,False
+LSTM-AE,2,other/3.csv,누수·물 추가,0.0,False
+LSTM-AE,2,other/4.csv,누수·물 추가,4.0,False
+LSTM-AE,2,other/5.csv,회전축 불균형,0.0,False
+LSTM-AE,2,other/6.csv,회전축 불균형,0.0,False
+LSTM-AE,2,other/7.csv,회전축 불균형,1.0,False
+LSTM-AE,2,other/8.csv,회전축 불균형,1.0,True
+LSTM-AE,2,other/9.csv,회전축 불균형,2.0,False
+LSTM-AE,2,other/10.csv,순환 수량 증가,2.0,False
+LSTM-AE,2,other/11.csv,순환 수량 증가,2.0,False
+LSTM-AE,2,other/12.csv,캐비테이션,31.0,False
+LSTM-AE,2,other/13.csv,캐비테이션,4.0,False
+LSTM-AE,2,other/14.csv,고온수 공급,4.0,False

@@ -1,0 +1,6 @@
+{
+ "device": "cpu",
+ "quick": false,
+ "torch": "2.14.1+cu132",
+ "total_min": 36.7
+}

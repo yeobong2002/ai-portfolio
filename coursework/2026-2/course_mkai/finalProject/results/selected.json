@@ -1,0 +1,5 @@
+{
+ "input": "10Hz_w10s_S14",
+ "method": "M3",
+ "rule": "q0.95_ema3_single"
+}

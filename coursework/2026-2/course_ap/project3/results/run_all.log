@@ -1,0 +1,530 @@
+
+##### run_all 시작 2026-11-09 00:14:43 (quick=False, from_stage=0) #####
+PyTorch 2.14.1+cu132, GPU: NVIDIA GeForce RTX 3060 Ti
+
+======================================================================
+[0 전처리] skab_preprocess.py --data SKAB/data --out C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\results/preprocess_summary.csv
+======================================================================
+[다운로드] 이미 데이터가 있습니다: SKAB/data (CSV 35개)
+         file  n_train  n_test  train_anomaly  test_anomaly_ratio  segments  train_windows  test_windows  test_no_window
+ valve1/0.csv      400     747              0               0.537         1            341           747               0
+ valve1/1.csv      400     745              0               0.540         1            341           745               0
+ valve1/2.csv      400     675              0               0.499         2            341           616              59
+ valve1/3.csv      400     748              0               0.540         1            341           748               0
+ valve1/4.csv      400     695              0               0.502         2            341           636              59
+ valve1/5.csv      400     754              0               0.534         1            341           754               0
+ valve1/6.csv      400     754              0               0.537         1            341           754               0
+ valve1/7.csv      400     694              0               0.584         2            341           635              59
+ valve1/8.csv      400     744              0               0.538         1            341           744               0
+ valve1/9.csv      400     748              0               0.537         1            341           748               0
+valve1/10.csv      400     746              0               0.538         1            341           746               0
+valve1/11.csv      400     741              0               0.538         1            341           741               0
+valve1/12.csv      400     740              0               0.539         1            341           740               0
+valve1/13.csv      400     740              0               0.539         1            341           740               0
+valve1/14.csv      400     739              0               0.540         1            341           739               0
+valve1/15.csv      400     750              0               0.539         1            341           750               0
+ valve2/0.csv      400     725              0               0.543         1            341           725               0
+ valve2/1.csv      400     663              0               0.502         2            341           604              59
+ valve2/2.csv      400     729              0               0.542         1            341           729               0
+ valve2/3.csv      400     595              0               0.664         1            341           595               0
+  other/1.csv      400     345              0               0.545         1            341           345               0
+  other/2.csv      104     676              0               0.568         2             45           617              59
+  other/3.csv      400     737              0               0.540         1            341           737               0
+  other/4.csv      400     791              0               0.499         1            341           791               0
+  other/5.csv      400     755              0               0.543         1            341           755               0
+  other/6.csv      400     747              0               0.538         1            341           747               0
+  other/7.csv      400     690              0               0.503         1            341           690               0
+  other/8.csv      400     747              0               0.539         1            341           747               0
+  other/9.csv      400     744              0               0.539         1            341           744               0
+ other/10.csv      400     927              0               0.632         1            341           927               0
+ other/11.csv      400     790              0               0.571         1            341           790               0
+ other/12.csv      400     648              0               0.477         1            341           648               0
+ other/13.csv      400     523              0               0.507         5            341           395             128
+ other/14.csv      400     505              0               0.598         1            341           505               0
+
+[점검]
+파일 수: 34
+학습 구간에 이상이 섞인 파일: 0 개
+학습 구간 정규화 후 평균(≈0): [ 0. -0. -0.  0. -0.  0. -0.  0.]
+학습 구간 정규화 후 표준편차(≈1): [1. 1. 1. 1. 1. 1. 1. 1.]
+학습 행 합계: 13304 / 테스트 행 합계: 24097
+윈도우(L=60) 학습 11298개 / 테스트 23674개, 윈도우 없는 테스트 시점 423개
+긴 공백(>10초)으로 구간이 나뉜 파일: valve1/2.csv, valve1/4.csv, valve1/7.csv, valve2/1.csv, other/2.csv, other/13.csv
+[0 전처리] 완료 (2초)
+
+======================================================================
+[1 EDA] skab_eda.py --data SKAB/data --out C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\results/eda_out
+======================================================================
+Traceback (most recent call last):
+  File "C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\skab_eda.py", line 14, in <module>
+    import seaborn as sns
+ModuleNotFoundError: No module named 'seaborn'
+[1 EDA] 실패 (1초)
+
+##### run_all 시작 2026-11-09 00:21:17 (quick=False, from_stage=0) #####
+PyTorch 2.14.1+cu132, GPU: NVIDIA GeForce RTX 3060 Ti
+
+======================================================================
+[0 전처리] skab_preprocess.py --data SKAB/data --out C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\results/preprocess_summary.csv
+======================================================================
+[다운로드] 이미 데이터가 있습니다: SKAB/data (CSV 35개)
+         file  n_train  n_test  train_anomaly  test_anomaly_ratio  segments  train_windows  test_windows  test_no_window
+ valve1/0.csv      400     747              0               0.537         1            341           747               0
+ valve1/1.csv      400     745              0               0.540         1            341           745               0
+ valve1/2.csv      400     675              0               0.499         2            341           616              59
+ valve1/3.csv      400     748              0               0.540         1            341           748               0
+ valve1/4.csv      400     695              0               0.502         2            341           636              59
+ valve1/5.csv      400     754              0               0.534         1            341           754               0
+ valve1/6.csv      400     754              0               0.537         1            341           754               0
+ valve1/7.csv      400     694              0               0.584         2            341           635              59
+ valve1/8.csv      400     744              0               0.538         1            341           744               0
+ valve1/9.csv      400     748              0               0.537         1            341           748               0
+valve1/10.csv      400     746              0               0.538         1            341           746               0
+valve1/11.csv      400     741              0               0.538         1            341           741               0
+valve1/12.csv      400     740              0               0.539         1            341           740               0
+valve1/13.csv      400     740              0               0.539         1            341           740               0
+valve1/14.csv      400     739              0               0.540         1            341           739               0
+valve1/15.csv      400     750              0               0.539         1            341           750               0
+ valve2/0.csv      400     725              0               0.543         1            341           725               0
+ valve2/1.csv      400     663              0               0.502         2            341           604              59
+ valve2/2.csv      400     729              0               0.542         1            341           729               0
+ valve2/3.csv      400     595              0               0.664         1            341           595               0
+  other/1.csv      400     345              0               0.545         1            341           345               0
+  other/2.csv      104     676              0               0.568         2             45           617              59
+  other/3.csv      400     737              0               0.540         1            341           737               0
+  other/4.csv      400     791              0               0.499         1            341           791               0
+  other/5.csv      400     755              0               0.543         1            341           755               0
+  other/6.csv      400     747              0               0.538         1            341           747               0
+  other/7.csv      400     690              0               0.503         1            341           690               0
+  other/8.csv      400     747              0               0.539         1            341           747               0
+  other/9.csv      400     744              0               0.539         1            341           744               0
+ other/10.csv      400     927              0               0.632         1            341           927               0
+ other/11.csv      400     790              0               0.571         1            341           790               0
+ other/12.csv      400     648              0               0.477         1            341           648               0
+ other/13.csv      400     523              0               0.507         5            341           395             128
+ other/14.csv      400     505              0               0.598         1            341           505               0
+
+[점검]
+파일 수: 34
+학습 구간에 이상이 섞인 파일: 0 개
+학습 구간 정규화 후 평균(≈0): [ 0. -0. -0.  0. -0.  0. -0.  0.]
+학습 구간 정규화 후 표준편차(≈1): [1. 1. 1. 1. 1. 1. 1. 1.]
+학습 행 합계: 13304 / 테스트 행 합계: 24097
+윈도우(L=60) 학습 11298개 / 테스트 23674개, 윈도우 없는 테스트 시점 423개
+긴 공백(>10초)으로 구간이 나뉜 파일: valve1/2.csv, valve1/4.csv, valve1/7.csv, valve2/1.csv, other/2.csv, other/13.csv
+[0 전처리] 완료 (2초)
+
+======================================================================
+[1 EDA] skab_eda.py --data SKAB/data --out C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\results/eda_out
+======================================================================
+전체 행 수: 37401 / 파일 수: 34
+전체 이상 비율: 0.349
+
+그룹별 이상 비율:
+         count      mean
+group                  
+other   14929  0.351062
+valve1  18160  0.347412
+valve2   4312  0.351809
+
+기술 통계:
+                        count     mean     std  ...      50%      75%      max
+Accelerometer1RMS    37401.0    0.108   0.134  ...    0.028    0.216    0.723
+Accelerometer2RMS    37401.0    0.136   0.151  ...    0.041    0.264    0.800
+Current              37401.0    1.464   0.741  ...    1.223    2.013    3.318
+Pressure             37401.0    0.071   0.261  ...    0.055    0.055    1.694
+Temperature          37401.0   76.794   8.832  ...   71.255   86.333   95.011
+Thermocouple         37401.0   26.054   2.644  ...   24.975   29.148   33.415
+Voltage              37401.0  229.824  10.932  ...  230.238  236.152  255.324
+Volume Flow RateRMS  37401.0   63.031  42.520  ...   32.034  125.321  133.688
+
+[8 rows x 8 columns]
+
+파일별 요약:
+          file  group  rows  anomaly_ratio  first_anomaly_t  anomaly_in_first_400  missing
+ valve1/0.csv valve1  1147       0.349608              573                     0        0
+ valve1/1.csv valve1  1145       0.351092              572                     0        0
+ valve1/2.csv valve1  1075       0.313488              566                     0        0
+ valve1/3.csv valve1  1148       0.351916              573                     0        0
+ valve1/4.csv valve1  1095       0.318721              573                     0        0
+ valve1/5.csv valve1  1154       0.349220              577                     0        0
+ valve1/6.csv valve1  1154       0.350953              576                     0        0
+ valve1/7.csv valve1  1094       0.370201              578                     0        0
+ valve1/8.csv valve1  1144       0.349650              572                     0        0
+ valve1/9.csv valve1  1148       0.350174              574                     0        0
+valve1/10.csv valve1  1146       0.349913              573                     0        0
+valve1/11.csv valve1  1141       0.349693              572                     0        0
+valve1/12.csv valve1  1140       0.350000              570                     0        0
+valve1/13.csv valve1  1140       0.350000              570                     0        0
+valve1/14.csv valve1  1139       0.350307              569                     0        0
+valve1/15.csv valve1  1150       0.351304              574                     0        0
+ valve2/0.csv valve2  1125       0.350222              562                     0        0
+ valve2/1.csv valve2  1063       0.313264              560                     0        0
+ valve2/2.csv valve2  1129       0.349867              565                     0        0
+ valve2/3.csv valve2   995       0.396985              564                     0        0
+  other/1.csv  other   745       0.252349              557                     0        0
+  other/2.csv  other   780       0.492308              104                   296        0
+  other/3.csv  other  1137       0.350044              568                     0        0
+  other/4.csv  other  1191       0.331654              796                     0        0
+  other/5.csv  other  1155       0.354978              572                     0        0
+  other/6.csv  other  1147       0.350480              573                     0        0
+  other/7.csv  other  1090       0.318349              572                     0        0
+  other/8.csv  other  1147       0.351351              572                     0        0
+  other/9.csv  other  1144       0.350524              572                     0        0
+ other/10.csv  other  1327       0.441598              570                     0        0
+ other/11.csv  other  1190       0.378992              570                     0        0
+ other/12.csv  other  1048       0.294847              568                     0        0
+ other/13.csv  other   923       0.287107              495                     0        0
+ other/14.csv  other   905       0.333702              571                     0        0
+
+그룹별 센서 반응도(이상평균-정상평균, z 단위):
+         Accelerometer1RMS  Accelerometer2RMS  ...  Voltage  Volume Flow RateRMS
+other               37.88              38.07  ...    -0.01                -5.51
+valve1               0.13               0.24  ...    -0.01                -5.91
+valve2               0.06               0.06  ...    -0.04                -3.81
+
+[3 rows x 8 columns]
+C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\skab_eda.py:137: UserWarning: Glyph 8722 (\N{MINUS SIGN}) missing from font(s) Malgun Gothic.
+  plt.tight_layout()
+C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\skab_eda.py:138: UserWarning: Glyph 8722 (\N{MINUS SIGN}) missing from font(s) Malgun Gothic.
+  plt.savefig(f"{args.out}/effect_size_heatmap.png", dpi=120)
+
+그래프와 요약표가 'C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\results/eda_out' 폴더에 저장되었습니다.
+[1 EDA] 완료 (7초)
+
+======================================================================
+[2 모델] run_stage2.py --data SKAB/data --out C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\results/stage2_out --epochs 150
+======================================================================
+[다운로드] 이미 데이터가 있습니다: SKAB/data (CSV 35개)
+[GMM] 학습+점수 2.6초
+[LSTM-AE] 학습 윈도우 10169개, 검증 1129개, device=cuda
+  epoch  1  train 0.8951  val 0.8500
+  epoch  2  train 0.8242  val 0.8189
+  epoch  3  train 0.8037  val 0.8054
+  epoch  4  train 0.7952  val 0.7987
+  epoch  5  train 0.7881  val 0.7931
+  epoch  6  train 0.7784  val 0.7802
+  epoch  7  train 0.7697  val 0.7721
+  epoch  8  train 0.7623  val 0.7634
+  epoch  9  train 0.7517  val 0.7549
+  epoch 10  train 0.7409  val 0.7439
+  epoch 11  train 0.7300  val 0.7318
+  epoch 12  train 0.7215  val 0.7230
+  epoch 13  train 0.7162  val 0.7186
+  epoch 14  train 0.7108  val 0.7143
+  epoch 15  train 0.7053  val 0.7069
+  epoch 16  train 0.7011  val 0.7041
+  epoch 17  train 0.6983  val 0.7018
+  epoch 18  train 0.6957  val 0.7016
+  epoch 19  train 0.6933  val 0.6970
+  epoch 20  train 0.6912  val 0.6946
+  epoch 21  train 0.6889  val 0.6913
+  epoch 22  train 0.6867  val 0.6884
+  epoch 23  train 0.6848  val 0.6880
+  epoch 24  train 0.6834  val 0.6850
+  epoch 25  train 0.6808  val 0.6831
+  epoch 26  train 0.6790  val 0.6809
+  epoch 27  train 0.6777  val 0.6794
+  epoch 28  train 0.6752  val 0.6769
+  epoch 29  train 0.6730  val 0.6759
+  epoch 30  train 0.6719  val 0.6743
+  epoch 31  train 0.6705  val 0.6722
+  epoch 32  train 0.6693  val 0.6713
+  epoch 33  train 0.6677  val 0.6706
+  epoch 34  train 0.6664  val 0.6690
+  epoch 35  train 0.6660  val 0.6679
+  epoch 36  train 0.6643  val 0.6663
+  epoch 37  train 0.6637  val 0.6673
+  epoch 38  train 0.6624  val 0.6653
+  epoch 39  train 0.6612  val 0.6639
+  epoch 40  train 0.6612  val 0.6638
+  epoch 41  train 0.6599  val 0.6624
+  epoch 42  train 0.6586  val 0.6619
+  epoch 43  train 0.6581  val 0.6600
+  epoch 44  train 0.6567  val 0.6593
+  epoch 45  train 0.6560  val 0.6580
+  epoch 46  train 0.6549  val 0.6571
+  epoch 47  train 0.6552  val 0.6571
+  epoch 48  train 0.6537  val 0.6569
+  epoch 49  train 0.6544  val 0.6563
+  epoch 50  train 0.6525  val 0.6546
+  epoch 51  train 0.6519  val 0.6556
+  epoch 52  train 0.6513  val 0.6559
+  epoch 53  train 0.6512  val 0.6529
+  epoch 54  train 0.6502  val 0.6539
+  epoch 55  train 0.6498  val 0.6515
+  epoch 56  train 0.6491  val 0.6519
+  epoch 57  train 0.6492  val 0.6522
+  epoch 58  train 0.6484  val 0.6511
+  epoch 59  train 0.6477  val 0.6503
+  epoch 60  train 0.6469  val 0.6497
+  epoch 61  train 0.6462  val 0.6496
+  epoch 62  train 0.6460  val 0.6513
+  epoch 63  train 0.6456  val 0.6481
+  epoch 64  train 0.6452  val 0.6516
+  epoch 65  train 0.6444  val 0.6462
+  epoch 66  train 0.6442  val 0.6464
+  epoch 67  train 0.6431  val 0.6457
+  epoch 68  train 0.6429  val 0.6454
+  epoch 69  train 0.6425  val 0.6452
+  epoch 70  train 0.6422  val 0.6456
+  epoch 71  train 0.6416  val 0.6440
+  epoch 72  train 0.6411  val 0.6432
+  epoch 73  train 0.6404  val 0.6431
+  epoch 74  train 0.6396  val 0.6422
+  epoch 75  train 0.6391  val 0.6424
+  epoch 76  train 0.6389  val 0.6433
+  epoch 77  train 0.6390  val 0.6414
+  epoch 78  train 0.6382  val 0.6402
+  epoch 79  train 0.6376  val 0.6411
+  epoch 80  train 0.6380  val 0.6393
+  epoch 81  train 0.6367  val 0.6402
+  epoch 82  train 0.6362  val 0.6393
+  epoch 83  train 0.6357  val 0.6398
+  epoch 84  train 0.6352  val 0.6378
+  epoch 85  train 0.6350  val 0.6380
+  epoch 86  train 0.6347  val 0.6392
+  epoch 87  train 0.6346  val 0.6367
+  epoch 88  train 0.6332  val 0.6369
+  epoch 89  train 0.6328  val 0.6346
+  epoch 90  train 0.6327  val 0.6356
+  epoch 91  train 0.6321  val 0.6344
+  epoch 92  train 0.6315  val 0.6345
+  epoch 93  train 0.6319  val 0.6338
+  epoch 94  train 0.6319  val 0.6348
+  epoch 95  train 0.6312  val 0.6340
+  epoch 96  train 0.6311  val 0.6340
+  epoch 97  train 0.6301  val 0.6329
+  epoch 98  train 0.6296  val 0.6319
+  epoch 99  train 0.6291  val 0.6321
+  epoch 100  train 0.6292  val 0.6345
+  epoch 101  train 0.6289  val 0.6315
+  epoch 102  train 0.6283  val 0.6328
+  epoch 103  train 0.6275  val 0.6315
+  epoch 104  train 0.6274  val 0.6315
+  epoch 105  train 0.6275  val 0.6309
+  epoch 106  train 0.6269  val 0.6296
+  epoch 107  train 0.6262  val 0.6304
+  epoch 108  train 0.6263  val 0.6305
+  epoch 109  train 0.6259  val 0.6305
+  epoch 110  train 0.6257  val 0.6295
+  epoch 111  train 0.6252  val 0.6300
+  epoch 112  train 0.6255  val 0.6275
+  epoch 113  train 0.6241  val 0.6274
+  epoch 114  train 0.6244  val 0.6278
+  epoch 115  train 0.6242  val 0.6279
+  epoch 116  train 0.6234  val 0.6266
+  epoch 117  train 0.6233  val 0.6273
+  epoch 118  train 0.6236  val 0.6271
+  epoch 119  train 0.6229  val 0.6272
+  epoch 120  train 0.6225  val 0.6248
+  epoch 121  train 0.6222  val 0.6252
+  epoch 122  train 0.6220  val 0.6247
+  epoch 123  train 0.6213  val 0.6248
+  epoch 124  train 0.6212  val 0.6252
+  epoch 125  train 0.6219  val 0.6243
+  epoch 126  train 0.6208  val 0.6242
+  epoch 127  train 0.6201  val 0.6239
+  epoch 128  train 0.6200  val 0.6238
+  epoch 129  train 0.6205  val 0.6234
+  epoch 130  train 0.6196  val 0.6234
+  epoch 131  train 0.6202  val 0.6257
+  epoch 132  train 0.6189  val 0.6220
+  epoch 133  train 0.6190  val 0.6221
+  epoch 134  train 0.6188  val 0.6216
+  epoch 135  train 0.6190  val 0.6219
+  epoch 136  train 0.6186  val 0.6215
+  epoch 137  train 0.6179  val 0.6221
+  epoch 138  train 0.6181  val 0.6224
+  epoch 139  train 0.6173  val 0.6222
+  조기 종료 (best val 0.6216)
+[LSTM-AE] 학습+점수 39.0초
+
+      model  group    F1   FAR   MAR  ROC-AUC  Precision  Recall
+       GMM     전체 0.763 0.583 0.080    0.789      0.652   0.920
+       GMM valve1 0.752 0.600 0.085    0.777      0.639   0.915
+       GMM valve2 0.747 0.648 0.099    0.755      0.638   0.901
+       GMM  other 0.781 0.544 0.068    0.818      0.672   0.932
+   LSTM-AE     전체 0.734 0.269 0.289    0.786      0.758   0.711
+   LSTM-AE valve1 0.736 0.212 0.311    0.800      0.790   0.689
+   LSTM-AE valve2 0.667 0.294 0.384    0.732      0.727   0.616
+   LSTM-AE  other 0.748 0.332 0.237    0.805      0.733   0.763
+전부 이상(기준선)     전체 0.703 1.000 0.000    0.500      0.542   1.000
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+Font 'default' does not have a glyph for '\u2212' [U+2212], substituting with a dummy symbol.
+
+결과가 'C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\results/stage2_out' 폴더에 저장되었습니다.
+[2 모델] 완료 (46초)
+
+======================================================================
+[3 개선] run_stage3.py --data SKAB/data --out C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\results/stage3_out --ae-epochs 60 --final-epochs 150 --seeds 0 1 2 --ablation-seeds 0 1 2
+======================================================================
+=== E1~E6 ablation ===
+[다운로드] 이미 데이터가 있습니다: SKAB/data (CSV 35개)
+  [GMM] {'sensors': 'all', 'gmm_k': 3, 'gmm_cov': 'full'} 학습 2초
+E1 GMM      thr=p95          F1 0.753 FAR 0.663 MAR 0.058 AUC 0.789
+E1 GMM      thr=p99          F1 0.763 FAR 0.583 MAR 0.080 AUC 0.789
+E1 GMM      thr=p99.5        F1 0.765 FAR 0.558 MAR 0.089 AUC 0.788
+E1 GMM      thr=p99.9        F1 0.766 FAR 0.508 MAR 0.113 AUC 0.788
+E1 GMM      thr=mean3sd      F1 0.764 FAR 0.563 MAR 0.088 AUC 0.788
+  [LSTM-AE] {'sensors': 'all', 'L': 60, 'latent': 32, 'epochs': 60, 'seed': 0, 'v': 2} 학습 17초
+  [LSTM-AE] {'sensors': 'all', 'L': 60, 'latent': 32, 'epochs': 60, 'seed': 1, 'v': 2} 학습 17초
+  [LSTM-AE] {'sensors': 'all', 'L': 60, 'latent': 32, 'epochs': 60, 'seed': 2, 'v': 2} 학습 15초
+E1 LSTM-AE  thr=p95          F1 0.729 FAR 0.328 MAR 0.266 AUC 0.768 ±0.015
+E1 LSTM-AE  thr=p99          F1 0.700 FAR 0.248 MAR 0.348 AUC 0.768 ±0.015
+E1 LSTM-AE  thr=p99.5        F1 0.689 FAR 0.228 MAR 0.372 AUC 0.769 ±0.015
+E1 LSTM-AE  thr=p99.9        F1 0.667 FAR 0.197 MAR 0.416 AUC 0.762 ±0.016
+E1 LSTM-AE  thr=mean3sd      F1 0.700 FAR 0.247 MAR 0.349 AUC 0.768 ±0.015
+E3 GMM      sensors=all          F1 0.763 FAR 0.583 MAR 0.080 AUC 0.789
+  [GMM] {'sensors': '-P', 'gmm_k': 3, 'gmm_cov': 'full'} 학습 1초
+E3 GMM      sensors=-P           F1 0.764 FAR 0.590 MAR 0.075 AUC 0.793
+  [GMM] {'sensors': '-P-V', 'gmm_k': 3, 'gmm_cov': 'full'} 학습 1초
+E3 GMM      sensors=-P-V         F1 0.767 FAR 0.583 MAR 0.072 AUC 0.799
+  [GMM] {'sensors': '-P-V-C', 'gmm_k': 3, 'gmm_cov': 'full'} 학습 1초
+E3 GMM      sensors=-P-V-C       F1 0.764 FAR 0.586 MAR 0.077 AUC 0.803
+E3 LSTM-AE  sensors=all          F1 0.700 FAR 0.248 MAR 0.348 AUC 0.768 ±0.015
+  [LSTM-AE] {'sensors': '-P', 'L': 60, 'latent': 32, 'epochs': 60, 'seed': 0, 'v': 2} 학습 16초
+  [LSTM-AE] {'sensors': '-P', 'L': 60, 'latent': 32, 'epochs': 60, 'seed': 1, 'v': 2} 학습 16초
+  [LSTM-AE] {'sensors': '-P', 'L': 60, 'latent': 32, 'epochs': 60, 'seed': 2, 'v': 2} 학습 16초
+E3 LSTM-AE  sensors=-P           F1 0.705 FAR 0.260 MAR 0.336 AUC 0.767 ±0.004
+  [LSTM-AE] {'sensors': '-P-V', 'L': 60, 'latent': 32, 'epochs': 60, 'seed': 0, 'v': 2} 학습 16초
+  [LSTM-AE] {'sensors': '-P-V', 'L': 60, 'latent': 32, 'epochs': 60, 'seed': 1, 'v': 2} 학습 16초
+  [LSTM-AE] {'sensors': '-P-V', 'L': 60, 'latent': 32, 'epochs': 60, 'seed': 2, 'v': 2} 학습 16초
+E3 LSTM-AE  sensors=-P-V         F1 0.730 FAR 0.296 MAR 0.280 AUC 0.784 ±0.012
+  [LSTM-AE] {'sensors': '-P-V-C', 'L': 60, 'latent': 32, 'epochs': 60, 'seed': 0, 'v': 2} 학습 16초
+  [LSTM-AE] {'sensors': '-P-V-C', 'L': 60, 'latent': 32, 'epochs': 60, 'seed': 1, 'v': 2} 학습 15초
+  [LSTM-AE] {'sensors': '-P-V-C', 'L': 60, 'latent': 32, 'epochs': 60, 'seed': 2, 'v': 2} 학습 16초
+E3 LSTM-AE  sensors=-P-V-C       F1 0.726 FAR 0.291 MAR 0.290 AUC 0.769 ±0.007
+  [LSTM-AE] {'sensors': 'all', 'L': 30, 'latent': 32, 'epochs': 60, 'seed': 0, 'v': 2} 학습 17초
+  [LSTM-AE] {'sensors': 'all', 'L': 30, 'latent': 32, 'epochs': 60, 'seed': 1, 'v': 2} 학습 17초
+  [LSTM-AE] {'sensors': 'all', 'L': 30, 'latent': 32, 'epochs': 60, 'seed': 2, 'v': 2} 학습 17초
+E4 LSTM-AE  L=30           F1 0.620 FAR 0.159 MAR 0.490 AUC 0.744 ±0.009
+E4 LSTM-AE  L=60           F1 0.700 FAR 0.248 MAR 0.348 AUC 0.768 ±0.015
+  [LSTM-AE] {'sensors': 'all', 'L': 120, 'latent': 32, 'epochs': 60, 'seed': 0, 'v': 2} 학습 14초
+  [LSTM-AE] {'sensors': 'all', 'L': 120, 'latent': 32, 'epochs': 60, 'seed': 1, 'v': 2} 학습 11초
+  [LSTM-AE] {'sensors': 'all', 'L': 120, 'latent': 32, 'epochs': 60, 'seed': 2, 'v': 2} 학습 13초
+E4 LSTM-AE  L=120          F1 0.745 FAR 0.336 MAR 0.238 AUC 0.778 ±0.005
+E5 GMM      k=1            F1 0.763 FAR 0.583 MAR 0.080 AUC 0.789
+E5 GMM      k=3            F1 0.767 FAR 0.484 MAR 0.124 AUC 0.789
+E5 GMM      k=5            F1 0.764 FAR 0.456 MAR 0.144 AUC 0.789
+E5 GMM      k=10           F1 0.757 FAR 0.423 MAR 0.173 AUC 0.789
+E5 LSTM-AE  k=1            F1 0.700 FAR 0.248 MAR 0.348 AUC 0.768 ±0.015
+E5 LSTM-AE  k=3            F1 0.644 FAR 0.184 MAR 0.450 AUC 0.768 ±0.015
+E5 LSTM-AE  k=5            F1 0.625 FAR 0.170 MAR 0.479 AUC 0.768 ±0.015
+E5 LSTM-AE  k=10           F1 0.602 FAR 0.156 MAR 0.512 AUC 0.768 ±0.015
+  [GMM] {'sensors': 'all', 'gmm_k': 1, 'gmm_cov': 'full'} 학습 0초
+E6 GMM      gmm_k=1            F1 0.761 FAR 0.517 MAR 0.117 AUC 0.780
+  [GMM] {'sensors': 'all', 'gmm_k': 2, 'gmm_cov': 'full'} 학습 0초
+E6 GMM      gmm_k=2            F1 0.761 FAR 0.556 MAR 0.097 AUC 0.767
+E6 GMM      gmm_k=3            F1 0.763 FAR 0.583 MAR 0.080 AUC 0.789
+  [GMM] {'sensors': 'all', 'gmm_k': 5, 'gmm_cov': 'full'} 학습 1초
+E6 GMM      gmm_k=5            F1 0.758 FAR 0.628 MAR 0.066 AUC 0.821
+  [GMM] {'sensors': 'all', 'gmm_k': 3, 'gmm_cov': 'diag'} 학습 0초
+E6 GMM      gmm_cov=diag         F1 0.765 FAR 0.510 MAR 0.113 AUC 0.788
+  [LSTM-AE] {'sensors': 'all', 'L': 60, 'latent': 16, 'epochs': 60, 'seed': 0, 'v': 2} 학습 16초
+  [LSTM-AE] {'sensors': 'all', 'L': 60, 'latent': 16, 'epochs': 60, 'seed': 1, 'v': 2} 학습 16초
+  [LSTM-AE] {'sensors': 'all', 'L': 60, 'latent': 16, 'epochs': 60, 'seed': 2, 'v': 2} 학습 15초
+E6 LSTM-AE  latent=16           F1 0.721 FAR 0.289 MAR 0.298 AUC 0.772 ±0.003
+E6 LSTM-AE  latent=32           F1 0.700 FAR 0.248 MAR 0.348 AUC 0.768 ±0.015
+  [LSTM-AE] {'sensors': 'all', 'L': 60, 'latent': 64, 'epochs': 60, 'seed': 0, 'v': 2} 학습 15초
+  [LSTM-AE] {'sensors': 'all', 'L': 60, 'latent': 64, 'epochs': 60, 'seed': 1, 'v': 2} 학습 15초
+  [LSTM-AE] {'sensors': 'all', 'L': 60, 'latent': 64, 'epochs': 60, 'seed': 2, 'v': 2} 학습 16초
+E6 LSTM-AE  latent=64           F1 0.693 FAR 0.246 MAR 0.360 AUC 0.764 ±0.018
+
+=== 최종 설정 (개선 전 vs 후) ===
+  [GMM] {'sensors': '-P-V-C', 'gmm_k': 5, 'gmm_cov': 'full'} 학습 1초
+  [LSTM-AE] {'sensors': '-P-V', 'L': 60, 'latent': 32, 'epochs': 150, 'seed': 0, 'v': 2} 학습 28초
+  [LSTM-AE] {'sensors': '-P-V', 'L': 60, 'latent': 32, 'epochs': 150, 'seed': 1, 'v': 2} 학습 38초
+  [LSTM-AE] {'sensors': '-P-V', 'L': 60, 'latent': 32, 'epochs': 150, 'seed': 2, 'v': 2} 학습 33초
+  [LSTM-AE] {'sensors': 'all', 'L': 60, 'latent': 32, 'epochs': 150, 'seed': 0, 'v': 2} 학습 36초
+  [LSTM-AE] {'sensors': 'all', 'L': 60, 'latent': 32, 'epochs': 150, 'seed': 1, 'v': 2} 학습 31초
+  [LSTM-AE] {'sensors': 'all', 'L': 60, 'latent': 32, 'epochs': 150, 'seed': 2, 'v': 2} 학습 29초
+
+[점수 설정 선정 근거]  (gain > required_gain 일 때만 변경)
+  model  factor base  base_AUC best_candidate  best_AUC    gain  required_gain  adopted  final
+    GMM sensors  all    0.7891         -P-V-C    0.8030  0.0139         0.0050     True -P-V-C
+    GMM   gmm_k    3    0.7891              5    0.8215  0.0323         0.0050     True      5
+    GMM gmm_cov full    0.7891           diag    0.7883 -0.0008         0.0050    False   full
+LSTM-AE sensors  all    0.7684           -P-V    0.7841  0.0157         0.0145     True   -P-V
+LSTM-AE       L   60    0.7684            120    0.7779  0.0095         0.0145    False     60
+LSTM-AE  latent   32    0.7684             16    0.7724  0.0041         0.0145    False     32
+{"GMM": {"sensors": "-P-V-C", "gmm_k": 5, "gmm_cov": "full", "L": 60, "latent": 32, "thr": "p99.5", "k": 5}, "LSTM-AE": {"sensors": "-P-V", "gmm_k": 3, "gmm_cov": "full", "L": 60, "latent": 32, "thr": "p95", "k": 1}}
+  model         stage  seeds    F1   FAR   MAR  ROC-AUC  F1_std  ROC-AUC_std
+    GMM 개선 전 (2단계 기준)      1 0.763 0.583 0.080    0.789   0.000        0.000
+    GMM     개선 후 (최종)      1 0.770 0.501 0.110    0.848   0.000        0.000
+LSTM-AE 개선 전 (2단계 기준)      3 0.706 0.248 0.339    0.773   0.019        0.010
+LSTM-AE     개선 후 (최종)      3 0.732 0.366 0.243    0.767   0.020        0.015
+
+결과가 'C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\results/stage3_out' 폴더에 저장되었습니다.
+[3 개선] 완료 (586초)
+
+======================================================================
+[4 분석] run_stage4.py --data SKAB/data --stage3 C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\results/stage3_out --out C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\results/stage4_out --final-epochs 150 --seeds 0 1 2
+======================================================================
+[다운로드] 이미 데이터가 있습니다: SKAB/data (CSV 35개)
+[A] 고장 유형별 성능
+   model     type  files    F1   FAR   MAR  ROC-AUC
+    GMM       전체     34 0.770 0.501 0.110    0.848
+    GMM 입구 밸브 폐쇄     16 0.758 0.502 0.126    0.857
+    GMM 출구 밸브 폐쇄      4 0.735 0.578 0.154    0.803
+    GMM  누수·물 추가      4 0.831 0.445 0.015    0.905
+    GMM  회전축 불균형      5 0.790 0.503 0.059    0.915
+    GMM 순환 수량 증가      2 0.829 0.590 0.018    0.799
+    GMM    캐비테이션      2 0.565 0.446 0.423    0.663
+    GMM   고온수 공급      1 0.923 0.202 0.026    0.949
+LSTM-AE       전체     34 0.732 0.366 0.243    0.767
+LSTM-AE 입구 밸브 폐쇄     16 0.721 0.344 0.267    0.767
+LSTM-AE 출구 밸브 폐쇄      4 0.693 0.372 0.314    0.706
+LSTM-AE  누수·물 추가      4 0.718 0.265 0.304    0.784
+LSTM-AE  회전축 불균형      5 0.778 0.481 0.095    0.899
+LSTM-AE 순환 수량 증가      2 0.807 0.496 0.102    0.788
+LSTM-AE    캐비테이션      2 0.523 0.324 0.526    0.628
+LSTM-AE   고온수 공급      1 0.915 0.240 0.021    0.933
+
+[B] 탐지 지연 요약 (알람이 꺼진 상태에서 고장이 시작된 경우만)
+          cases  median_delay_s  mean_delay_s  max_delay_s  missed
+model                                                            
+GMM         23             9.0          22.5         65.0       0
+LSTM-AE     84             3.0           6.8         35.0       0
+[B] 고장 직전에 이미 알람이 켜져 있던 파일 수(seed 평균, 요약에서 제외): {'GMM': 11.0, 'LSTM-AE': 6.0}
+
+[B] 유형별 중앙 지연(초, 같은 기준)
+ model      GMM  LSTM-AE
+type                   
+입구 밸브 폐쇄  29.0      5.0
+출구 밸브 폐쇄  53.0      9.0
+누수·물 추가    8.5      4.0
+회전축 불균형    4.5      0.5
+순환 수량 증가   5.0      2.0
+캐비테이션      9.0      7.0
+고온수 공급     8.0      4.0
+
+[C] 파일별 AUC: GMM 우세 27/34, 중앙값 GMM 0.900 vs LSTM-AE 0.844, Wilcoxon p = 0.0002
+
+[D] 오류 분석
+   model  고장 전 FAR  고장 후 FAR  오경보 중 고장 후 비중  고장 후 정상 비중(전체 정상 중)  고장 중 MAR
+    GMM     0.207     0.824          0.784                0.477     0.110
+LSTM-AE     0.190     0.559          0.729                0.477     0.243
+
+[E] 고장 후 센서 이동량 (|고장 후 평균 − 고장 전 평균|, z 단위, 파일 중앙값)
+                      shift_abs  shift>1σ 파일 비율
+sensor                                        
+Thermocouple              3.10            0.87
+Temperature               1.09            0.61
+Accelerometer2RMS         0.53            0.26
+Accelerometer1RMS         0.44            0.16
+Volume Flow RateRMS       0.41            0.23
+Current                   0.12            0.00
+Pressure                  0.10            0.00
+Voltage                   0.06            0.00
+C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\run_stage4.py:276: UserWarning: Glyph 8722 (\N{MINUS SIGN}) missing from font(s) Malgun Gothic.
+  plt.tight_layout(); plt.savefig(f"{args.out}/fig_E_post_fault_shift.png", dpi=130); plt.close()
+
+결과가 'C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\results/stage4_out' 폴더에 저장되었습니다.
+[4 분석] 완료 (5초)
+
+전체 완료 (10.8분). 결과 폴더: C:\Users\IBYEO\PycharmProjects\grad_school\course_mkai\project3\skab_project3_code\results

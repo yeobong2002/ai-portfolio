@@ -1,0 +1,15 @@
+{
+  "delay_median_s": {
+    "GMM": 9.0,
+    "LSTM-AE": 3.0
+  },
+  "already_on_files": {
+    "GMM": 11.0,
+    "LSTM-AE": 6.0
+  },
+  "wilcoxon_p": 0.00016353768296539783,
+  "gmm_wins": 27,
+  "n_files": 34,
+  "auc_median_gmm": 0.9001861076837965,
+  "auc_median_ae": 0.8443597978122637
+}

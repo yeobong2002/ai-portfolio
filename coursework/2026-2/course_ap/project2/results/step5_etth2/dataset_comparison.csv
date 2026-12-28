@@ -1,0 +1,4 @@
+﻿model,ETTh1,ETTh2
+RNN,8.0,41.2
+LSTM,6.8,38.0
+GRU,8.6,40.7
